@@ -1,6 +1,6 @@
 # List of Blocks
 ### Marsh
-A mud-block that has grass on top.
+A mud-block that has grass on top. It generates naturally as a surface block of the Marshland biome.
 ### Wisting log
 Log of the Wisting tree.
 ### Aluminium Ore
